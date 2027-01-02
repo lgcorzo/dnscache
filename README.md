@@ -14,7 +14,7 @@ Maintained fork of [minio/dnscache](https://github.com/minio/dnscache). It appli
 ## 🛡️ Dark Gravity Factory: Technological Sovereignty & Security Rationale
 
 ### 1. Architectural Role in Dark Gravity
-In the **Dark Gravity Autonomous CA/CD Software Factory (V7.2 / V7.3)**, Provides zero-allocation concurrent DNS caching for Dark Gravity's outbound polling daemons across Kubernetes cluster services.
+In the **Dark Gravity Autonomous CA/CD Software Factory**, Provides zero-allocation concurrent DNS caching for Dark Gravity's outbound polling daemons across Kubernetes cluster services.
 
 ### 2. Supply-Chain Sovereignty & Independent Maintenance
 - **Insulation from Upstream License Closures:** When upstream open-source projects close distributions or alter licensing terms, Dark Gravity maintains **semantic mirrors and patched forks** to reduce dependency on upstream commercial distribution shifts.
